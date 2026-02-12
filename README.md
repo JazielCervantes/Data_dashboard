@@ -43,7 +43,7 @@ Antes de comenzar, asegúrate de tener instalado:
 ### 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/JazielCervantes/Data_dashboard.git
+git clone https://github.com/JazielCervantes/Data_dashboard
 cd Data_dashboard
 ```
 

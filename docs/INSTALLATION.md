@@ -33,8 +33,8 @@ sudo apt install python3.10 python3-pip python3-venv nodejs npm mysql-server git
 
 ```bash
 # Si tienes el proyecto en GitHub
-git clone https://github.com/tu-usuario/data-dashboard.git
-cd data-dashboard
+git clone https://github.com/JazielCervantes/Data_dashboard
+cd Data_dashboard
 
 # O descarga el ZIP y extráelo
 ```
